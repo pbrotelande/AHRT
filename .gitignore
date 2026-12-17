@@ -1,2 +1,8 @@
 /old_stuff/
 *.zip
+
+__pycache__/
+/row_segments_*/
+
+/trocr_finetuned_model/
+/trocr_finetuned/
